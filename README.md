@@ -4,6 +4,8 @@
 
 # The Cost of Sounding Different: Accent Bias in Audio Language Models
 
+🏆 **[Outstanding Paper Award — EMNLP 2026](https://2026.emnlp.org/program/awards_papers/)** · [Paper (ACL Anthology)](https://aclanthology.org/2026.emnlp-main.1612/)
+
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License: MIT"/></a>
   <img src="https://img.shields.io/badge/python-3.10-3776AB?logo=python&logoColor=white" alt="Python 3.10"/>
@@ -92,10 +94,31 @@ The same accent ordering holds across all three domains:
 ## Citation
 
 ```bibtex
-@inproceedings{accent-bias-audio-lms,
-  title  = {Implicit Accent Bias in Audio Language Models},
-  author = {Anonymous},
-  year   = {2026},
-  note   = {Under review}
+@inproceedings{srivastava-etal-2026-cost,
+    title = "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+    author = "Srivastava, Aruna  and
+      Ahia, Orevaoghene  and
+      Lucy, Li  and
+      Christendat, Ashley  and
+      Chattopadhyay, Sameep  and
+      Samir, Farhan  and
+      Afonja, Tejumade  and
+      Hofmann, Valentin  and
+      Kumar, Sachin  and
+      Smith, Noah A.  and
+      Tsvetkov, Yulia",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.1612/",
+    doi = "10.18653/2026.emnlp-main.1612",
+    pages = "36660--36687",
+    ISBN = "979-8-89176-459-0"
 }
 ```
